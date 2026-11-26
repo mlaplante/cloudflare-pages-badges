@@ -18,11 +18,7 @@ export interface ProjectDeployment {
 }
 
 export type ProjectStageStatus =
-  | "success"
-  | "canceled"
-  | "idle"
-  | "active"
-  | "failure";
+  "success" | "canceled" | "idle" | "active" | "failure";
 
 export interface ProjectStage {
   name?: string;
